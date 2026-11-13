@@ -1,6 +1,6 @@
 {
   "name": "@presencis/halo-verify",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Offline Ed25519 and ML-DSA-65 checks for Presencis hybrid signatures, evidence packs, and audit receipts.",
   "license": "Apache-2.0",
   "type": "module",
@@ -8,7 +8,7 @@
     "node": ">=22"
   },
   "bin": {
-    "halo-verify": "./bin/halo-verify.mjs"
+    "halo-verify": "bin/halo-verify.mjs"
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -37,7 +37,7 @@
     "typescript": "^5.7.3"
   },
   "author": "Presencis Ltd <github@presencis.com>",
-  "homepage": "https://github.com/Presencis-com/halo-verify#readme",
+  "homepage": "https://presencis.com/halo/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Presencis-com/halo-verify.git"
