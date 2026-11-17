@@ -49,3 +49,11 @@ halo-verify verify-hybrid --file hybrid.json
 `verify-hybrid` reads JSON: `signature`, `identityKey`, `messageHex`, and optional `allowDevMockMlDsa`.
 
 Exit `0` when the verdict is verified. Exit `1` when the document is invalid, tampered, or not JSON. Exit `2` on a usage error, including a missing file. The verdict is one JSON object on stdout.
+
+## Related Documentation
+
+- [Halo Cryptography & Identity](https://presencis.com/halo/) · [Public Receipt Verifier](https://presencis.com/verify/)
+- [Forge Prover — Deterministic Verification](https://presencis.com/solutions/forge-prover/)
+- [Edge Mend — Governed Remediation](https://presencis.com/solutions/edge-mend/)
+- [Vigil Evidence Packs](https://presencis.com/solutions/vigil/) · [Aegis Assurance](https://presencis.com/solutions/aegis/)
+
