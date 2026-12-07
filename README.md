@@ -1,8 +1,8 @@
 # @presencis/halo-verify
 
-Apache-2.0 offline verifier for Presencis hybrid signatures, evidence packs, and audit receipts.
+Apache-2.0 offline verifier for hybrid cryptographic signatures, chained evidence packs, and signed audit receipts.
 
-Pure TypeScript. Node.js 22 or later, and browser `import`. No native module is shipped. Cryptography is Ed25519, FIPS 204 ML-DSA-65, and SHA-256 from the Noble libraries.
+Pure TypeScript. Node.js 22 or later, and browser `import`. No native module is shipped and zero network calls are made. Cryptography uses Ed25519, FIPS 204 ML-DSA-65, and SHA-256 from the audited Noble libraries.
 
 ```bash
 npm install
@@ -16,7 +16,7 @@ npm test
 
 `verifyHybridSignature` checks an Ed25519 signature (32-byte public key, 64-byte signature) and an ML-DSA-65 signature (1952-byte public key, 3309-byte signature) over the same bytes. Pass the document or a digest you already computed. `alg: "dev-mock-v1"` is rejected unless `allowDevMockMlDsa` is `true`, and then only Ed25519 is checked.
 
-`verifyEvidencePack` checks a `presencis-vigil-evidence-v1` pack:
+`verifyEvidencePack` checks a chained SHA-256 + ML-DSA-65 evidence pack:
 
 - Canonical header, then `link_i = SHA-256(link_{i-1} || canonical finding line)`. Genesis is `SHA-256(canonical header)`.
 - `SHA-256(expectedPublicKey)` must equal `signature.key_id`. The public key is an argument, not a field the pack can choose.
@@ -24,7 +24,7 @@ npm test
 - The all-zero 32-byte seed key is rejected unless `allowDevelopmentKey` is `true`.
 - An optional `presencis-evidence-envelope-v1` signature is checked when present. It is absent on a legacy pack.
 
-`verifyAuditReceipt` checks `presencis-sovereign-audit-receipt-v1` and `presencis-sovereign-audit-receipt-v2`:
+`verifyAuditReceipt` checks v1 and v2 signed audit receipts:
 
 - Canonical preimage lines, hashed with SHA-256, must equal `binding.head`.
 - v2 slots must appear in ascending order: `boot`, `code`, `merge`, `model`, `model-delta`, `replay`, `residency`.
@@ -50,10 +50,8 @@ halo-verify verify-hybrid --file hybrid.json
 
 Exit `0` when the verdict is verified. Exit `1` when the document is invalid, tampered, or not JSON. Exit `2` on a usage error, including a missing file. The verdict is one JSON object on stdout.
 
-## Related Documentation
+## Related Links
 
-- [Halo Cryptography & Identity](https://presencis.com/halo/) · [Public Receipt Verifier](https://presencis.com/verify/)
-- [Forge Prover — Deterministic Verification](https://presencis.com/solutions/forge-prover/)
-- [Edge Mend — Governed Remediation](https://presencis.com/solutions/edge-mend/)
-- [Vigil Evidence Packs](https://presencis.com/solutions/vigil/) · [Aegis Assurance](https://presencis.com/solutions/aegis/)
-
+- [Offline Browser Receipt Inspector (Hugging Face Space)](https://huggingface.co/spaces/presencis/posture-receipt-inspector) · [`presencis.com/verify/`](https://presencis.com/verify/)
+- [AI-BOM / CBOM / VSBOM Schemas (`@presencis/bom-schemas`)](https://github.com/Presencis-com/bom-schemas)
+- [Presencis Ltd — Good Actor Charter](https://presencis.com/charter/) · [Foundry](https://presencis.com/)
