@@ -37,7 +37,7 @@
     "typescript": "^5.7.3"
   },
   "author": "Presencis Ltd <github@presencis.com>",
-  "homepage": "https://github.com/Presencis-com/halo-verify#readme",
+  "homepage": "https://presencis.dev/verify/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Presencis-com/halo-verify.git"
@@ -46,13 +46,21 @@
     "url": "https://github.com/Presencis-com/halo-verify/issues"
   },
   "keywords": [
+    "presencis",
     "ml-dsa-65",
     "fips-204",
     "ed25519",
     "post-quantum",
     "audit-receipt",
+    "evidence-pack",
     "ai-assurance",
-    "verification"
+    "verification",
+    "ai-bom",
+    "cbom",
+    "vsbom",
+    "living-vsbom",
+    "mcp",
+    "typescript"
   ],
   "publishConfig": {
     "access": "public"
