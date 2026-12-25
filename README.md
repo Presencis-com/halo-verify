@@ -52,6 +52,8 @@ Exit `0` when the verdict is verified. Exit `1` when the document is invalid, ta
 
 ## Related Links
 
-- [Offline Browser Receipt Inspector (Hugging Face Space)](https://huggingface.co/spaces/presencis/posture-receipt-inspector) · [`presencis.com/verify/`](https://presencis.com/verify/)
-- [AI-BOM / CBOM / VSBOM Schemas (`@presencis/bom-schemas`)](https://github.com/Presencis-com/bom-schemas)
-- [Presencis Ltd — Good Actor Charter](https://presencis.com/charter/) · [Foundry](https://presencis.com/)
+- [Offline Browser & WASM Verifier (`@presencis/verify`)](https://presencis.dev/verify/) · [Hugging Face Posture & Receipt Inspector Space](https://huggingface.co/spaces/presencis/posture-receipt-inspector)
+- [All 7 SchemaStore `#7009` BOM & Receipt Schemas (`@presencis/bom-schemas`)](https://presencis.dev/schemas/) · [Hugging Face Schema Dataset](https://huggingface.co/datasets/presencis/open-verification-schemas)
+- [Verification APIs (26 Families) & Headless MCP (`@presencis/mcp`)](https://presencis.dev/apis/) · [`@presencis/mcp` on npm](https://www.npmjs.com/package/@presencis/mcp)
+- [Open Specifications (Living VSBOM 1.0, LIP-MANIFEST 1.0, LIP-COMPUTE 1.0, Metered Receipt 1.0)](https://presencis.dev/specs/)
+- [Presencis Research, Development & Engineering](https://presencis.dev/) · [Good Actor Charter](https://presencis.dev/charter/) · [Creative OS](https://presencis.com/)
